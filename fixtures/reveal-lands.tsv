@@ -1,0 +1,32 @@
+# case	land	controller hand	opposing battlefield
+empty	Choked Estuary	-	-
+island	Choked Estuary	Island	-
+swamp	Choked Estuary	Swamp	-
+nonbasic	Choked Estuary	Underground Sea	-
+wrong-color-source	Choked Estuary	Darkslick Shores	-
+only-on-board	Choked Estuary	Forest	Island
+moon	Choked Estuary	Island	Blood Moon
+opponent-taps	Choked Estuary	Island	Thalia, Heretic Cathar
+find-match	Port Town	Forest;Savannah;Mountain	-
+forest	Game Trail	Forest	-
+giant	Ancient Amphitheater	Hill Giant	-
+goblin	Auntie's Hovel	Goblin Piker	-
+kindred	Auntie's Hovel	Tarfire	-
+changeling	Secluded Glen	Universal Automaton	-
+wrong-tribe	Gilt-Leaf Palace	Hill Giant	-
+prefer-basic	Port Town	Tundra;Island	-
+prefer-duplicate	Choked Estuary	Island;Swamp;Swamp	-
+excess	Choked Estuary	Underground Sea;Swamp;Island;Island	-
+creature-choice	Ancient Amphitheater	Hill Giant;Bonebreaker Giant	-
+elemental	Flamekin Village	Air Elemental	-
+bosk	Murmuring Bosk	Ironroot Treefolk	-
+kithkin	Rustic Clachan	Universal Automaton	-
+hub	Wanderwine Hub	Merfolk of the Pearl Trident	-
+foreboding	Foreboding Ruins	Mountain	-
+fortified	Fortified Village	Plains	-
+frostboil	Frostboil Snarl	Island	-
+furycalm	Furycalm Snarl	Mountain	-
+necroblossom	Necroblossom Snarl	Forest	-
+shineshadow	Shineshadow Snarl	Plains	-
+vineglimmer	Vineglimmer Snarl	Forest	-
+primal	Primal Beyond	Air Elemental	-

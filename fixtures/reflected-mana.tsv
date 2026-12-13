@@ -1,0 +1,16 @@
+signet-five	Arcane Signet	Najeela, the Blade-Blossom	-	-
+signet-two	Arcane Signet	Yuriko, the Tiger's Shadow	-	-
+signet-none	Arcane Signet	-	-	-
+signet-white	Arcane Signet	Isamaru, Hound of Konda	-	-
+signet-colorless	Arcane Signet	Kozilek, the Great Distortion	-	-
+stone	Fellwar Stone	-	Forest	Island;Wastes
+stone-no-lands	Fellwar Stone	-	Mountain	Fellwar Stone
+stone-orchard	Fellwar Stone	-	Forest	Exotic Orchard
+stone-two-pools	Fellwar Stone	-	Forest	Reflecting Pool;Reflecting Pool
+pool	Reflecting Pool	-	Wastes;Mountain	-
+pool-no-lands	Reflecting Pool	-	Fellwar Stone;Arcane Signet	Forest
+pool-cycle	Reflecting Pool	-	Reflecting Pool;Exotic Orchard	Wastes;Island
+pool-verge	Reflecting Pool	-	Gloomlake Verge	-
+pool-restricted	Reflecting Pool	-	Ancient Ziggurat	-
+pool-filter	Reflecting Pool	-	Mystic Gate	-
+pool-orchards	Reflecting Pool	-	Exotic Orchard;Wastes	Exotic Orchard

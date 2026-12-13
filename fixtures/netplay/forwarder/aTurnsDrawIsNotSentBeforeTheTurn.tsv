@@ -1,0 +1,22 @@
+Z	1:Library,2:Library,3:Library,4:Library,5:Library,6:Library,7:Library,8:Library,9:Library,10:Library
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	0,1,2,3	-1848880200
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventTurnEnded	-	-
+B	4,5	-1848880200
+E	forge.game.event.GameEventTurnBegan	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	6,7,8,9,10	-1848880200
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventZone	-	1:-
+E	forge.game.event.GameEventZone	-	1:Hand
+E	forge.game.event.GameEventCardChangeZone	1:Library:Hand	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	11,12,13,14,15,16	6502060

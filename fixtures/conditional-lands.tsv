@@ -1,0 +1,26 @@
+opponents	Bountiful Promenade
+opponents	Luxury Suite
+opponents	Morphic Pool
+opponents	Rejuvenating Springs
+opponents	Sea of Clouds
+opponents	Spectator Seating
+opponents	Spire Garden
+opponents	Training Center
+opponents	Undergrowth Stadium
+opponents	Vault of Champions
+life	Abandoned Campground
+life	Bleeding Woods
+life	Etched Cornfield
+life	Lakeside Shack
+life	Murky Sewer
+life	Neglected Manor
+life	Peculiar Lighthouse
+life	Raucous Carnival
+life	Razortrap Gorge
+life	Strangled Cemetery
+sacrifice	Balduvian Trading Post	Mountain,Plains	tapped Mountain,Plains	1
+sacrifice	Heart of Yavimaya	tapped Forest,Plains	Island,Plains	1
+sacrifice	Kjeldoran Outpost	tapped Plains,Mountain	Island,Mountain	1
+sacrifice	Soldevi Excavations	Island,Mountain	tapped Island,Mountain	1
+sacrifice	Lotus Vale	Mountain,Island,tapped Forest	Island,tapped Forest	2
+sacrifice	Scorched Ruins	Mountain,Island,tapped Forest	Island,tapped Forest	2

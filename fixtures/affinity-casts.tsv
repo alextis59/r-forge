@@ -1,0 +1,13 @@
+# label	spell	untapped mana lands	tapped permanents	opposing permanents
+short	Frogmite	2 Island	1 Ornithopter	4 Ornithopter
+exact	Frogmite	2 Island	2 Ornithopter	-
+free	Frogmite	-	4 Ornithopter	-
+enforcer	Myr Enforcer	3 Island	4 Memnite	-
+artifact-land	Thoughtcast	1 Seat of the Synod	3 Memnite	-
+colored-pip	Thoughtcast	1 Forest	5 Memnite	-
+islands	Spire Golem	3 Island	-	-
+other-lands	Spire Golem	3 Forest	-	4 Island
+outlaw	Hellspur Brute	1 Mountain	4 Raging Goblin	-
+mercenaries	Hellspur Brute	1 Mountain	4 Changeling Outcast	-
+tax	Frogmite	-	3 Memnite|1 Sphere of Resistance	-
+tax-paid	Frogmite	1 Island	3 Memnite|1 Sphere of Resistance	-

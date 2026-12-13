@@ -1,0 +1,14 @@
+# label	own battlefield	own hand	card on top
+early-land	Island|Island	-	Forest
+early-spell	Island|Island	-	Shock
+early-mox	Island|Island	-	Mox Sapphire
+hand-land	Island|Island	Forest	Shock
+full-hand	Island|Island	Forest|Forest|Opt|Shock	Plains
+flooded	Island|Island|Island|Island|Island|Island|Island	-	Plains
+repeated-basic	Island|Island|Island|Island|Island|Island	-	Island
+new-basic	Island|Island|Island|Island|Island|Island	-	Forest
+affordable	Island|Island|Island|Island	-	Hill Giant
+expensive	Island|Island|Island|Island	-	Air Elemental
+next-land	Island|Island|Island|Island	Forest	Air Elemental
+weak-creature	Island|Island|Island|Island|Grizzly Bears|Hill Giant|Air Elemental|Grizzly Bears|Hill Giant	-	Merfolk of the Pearl Trident
+big-creature	Island|Island|Island|Island|Grizzly Bears|Hill Giant|Air Elemental|Grizzly Bears|Hill Giant	Forest	Air Elemental

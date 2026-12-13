@@ -1,0 +1,18 @@
+# label	profile	count and card name
+fewer-than-twelve	auto	11 Hill Giant|8 Mountain
+red-aggro	auto	12 Raging Goblin|4 Hill Giant|12 Mountain
+burn	auto	4 Shock|4 Lightning Bolt|4 Raging Goblin|8 Mountain
+control	auto	4 Counterspell|4 Grizzly Bears|4 Hill Giant|12 Island
+midrange	auto	12 Hill Giant|12 Mountain
+ramp	auto	8 Llanowar Elves|4 Air Elemental|8 Forest
+forced-ramp	ramp	12 Raging Goblin|12 Mountain
+off	off	12 Raging Goblin|12 Mountain
+rituals	auto	8 Dark Ritual|4 Hill Giant|12 Swamp
+forced-combo	combo	12 Hill Giant|12 Mountain
+storm-rituals-and-draw	auto	2 Grapeshot|4 Dark Ritual|4 Ancestral Recall|2 Hill Giant|12 Island
+storm-below-threshold	auto	2 Grapeshot|4 Dark Ritual|3 Ancestral Recall|3 Hill Giant|12 Island
+cascade-one-hit	auto	4 Bloodbraid Elf|4 Crashing Footfalls|4 Hill Giant|12 Forest
+cascade-two-hits	auto	4 Bloodbraid Elf|4 Crashing Footfalls|2 Lightning Bolt|2 Hill Giant|12 Forest
+cascade-three-hits	auto	4 Bloodbraid Elf|4 Crashing Footfalls|2 Lightning Bolt|2 Grizzly Bears|12 Forest
+cascade-below-threshold	auto	3 Bloodbraid Elf|4 Crashing Footfalls|5 Hill Giant|12 Forest
+cascade-prefers-mass-reanimation	auto	4 Bloodbraid Elf|4 Living End|10 Hill Giant|12 Forest

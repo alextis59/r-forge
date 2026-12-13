@@ -1,0 +1,21 @@
+# label	own battlefield	own hand	opposing battlefield	opposing hand
+empty	-	-	-	-
+first-land	-	Island	-	-
+many-lands	Island|Island|Island	Island|Island|Island|Island|Island	-	-
+single-opt	Island|Island|Island	Opt	-	-
+opt-and-body	Island|Island|Island	Opt|Air Elemental	-	-
+almost-castable	Island|Island|Island	Island|Air Elemental	-	-
+own-draw	Island|Island|Island|Island	Divination|Air Elemental	-	-
+opponent-draw	Island|Island|Island|Island	Divination|Air Elemental	-	Grizzly Bears
+unknown-opponent-cards	-	-	-	Forest|Island|Mountain|Island|Forest|Forest|Hill Giant|Island
+one-answer	Swamp|Swamp|Swamp	Doom Blade	Serra Angel	-
+two-answers	Swamp|Swamp|Swamp	Doom Blade|Doom Blade	Serra Angel	-
+three-answers	Swamp|Swamp|Swamp	Doom Blade|Doom Blade|Doom Blade	Serra Angel	-
+answer-out-of-reach	-	Doom Blade	Serra Angel	-
+counter-empty-hand	Island|Island	Counterspell	Serra Angel	-
+counter-full-hand	Island|Island	Counterspell	Serra Angel	Grizzly Bears
+weak-body	Merfolk of the Pearl Trident	-	-	-
+outclassed	Merfolk of the Pearl Trident	-	Serra Angel	-
+trades	Merfolk of the Pearl Trident	-	Merfolk of the Pearl Trident	-
+abilities	Raging Goblin	-	Serra Angel	-
+selection	-	Consider|Impulse|Opt|Preordain|Shock|Brainstorm	-	-

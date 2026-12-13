@@ -1,0 +1,15 @@
+# case	available basic lands	hand	battlefield	graveyard	rejected spell
+dreams-exact	10	Peer into the Abyss|Underworld Dreams	-	-	-
+dreams-short	9	Peer into the Abyss|Underworld Dreams	-	-	-
+reject-first	10	Peer into the Abyss|Underworld Dreams	-	-	Underworld Dreams
+dreams-in-play	7	Peer into the Abyss	Underworld Dreams	-	-
+graveyard	4	Unburial Rites	-	Iona, Shield of Emeria	-
+permanent-pair	4	Gravecrawler|Phyrexian Altar	-	-	-
+pair-missing	25	Seeker of Skybreak	-	-	-
+land-in-hand	4	Maze of Ith|Argothian Elder	-	-	-
+land-in-play	4	Argothian Elder	Maze of Ith	-	-
+held-nonpermanent-pair	20	Chandra's Ignition	Blightsteel Colossus	-	-
+cheapest-permanent	25	Kiki-Jiki, Mirror Breaker|Village Bell-Ringer	-	-	-
+duplicate-slot	25	Peer into the Abyss|Underworld Dreams|Underworld Dreams	-	-	-
+dedicated	25	Time Vault|Voltaic Key	-	-	-
+missing-part	25	Village Bell-Ringer	-	-	-

@@ -1,0 +1,58 @@
+Z	1:Battlefield,2:Battlefield
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	0,1,2,3	495690210
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventCardTapped	-	-
+E	forge.game.event.GameEventAttackersDeclared	-	-
+E	forge.game.event.GameEventCombatChanged	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	4,5,6,7,8,9	495690210
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventBlockersDeclared	2	-
+E	forge.game.event.GameEventCombatChanged	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	10,11,12,13,14	495690210
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventCardDamaged	2	-
+E	forge.game.event.GameEventCardDamaged	1	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventCardDestroyed	-	-
+E	forge.game.event.GameEventZone	-	2:-
+E	forge.game.event.GameEventZone	-	2:Graveyard
+E	forge.game.event.GameEventCardChangeZone	2:Battlefield:Graveyard	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32	571394399
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	33,34,35	571394399
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventCombatEnded	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	36,37,38,39	571394399
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	40,41,42	571394399
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventCardStatsChanged	-	-
+E	forge.game.event.GameEventTurnEnded	-	-
+B	43,44,45	571394399
+E	forge.game.event.GameEventTurnBegan	-	-
+E	forge.game.event.GameEventTurnPhase	-	-

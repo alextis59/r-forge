@@ -1,0 +1,17 @@
+# label	own battlefield	own hand	opposing battlefield	opposing hand
+burn-empty	Mountain	Mountain|Lightning Bolt	-	-
+burn-creature	Mountain	Lightning Bolt	Runeclaw Bear	-
+counter-empty	Island|Island	Counterspell	-	-
+counter-live	Island|Island	Counterspell	-	Runeclaw Bear
+two-counters	Island|Island|Island|Island	Counterspell|Counterspell	-	Runeclaw Bear
+tidebinder-mana	Island|Island|Island	Tishana's Tidebinder	Llanowar Elves	-
+tidebinder-ability	Island|Island|Island	Tishana's Tidebinder	Eladamri, Korvecdal	-
+tidebinder-trigger	Island|Island|Island	Tishana's Tidebinder	Soul Warden	-
+mystic-live	Island|Island|Island|Island	Frilled Mystic	-	Runeclaw Bear
+trick-alone	Forest	Giant Growth	-	-
+trick-creature	Forest|Runeclaw Bear	Giant Growth	-	-
+vial-match	Forest|Aether Vial	Grizzly Bears	-	-
+vial-miss	Forest|Aether Vial	Hill Giant	-	-
+piper	Forest|Elvish Piper	Hill Giant	-	-
+amulet-short	Forest|Forest|Forest|Quicksilver Amulet	Hill Giant	-	-
+amulet-ready	Forest|Forest|Forest|Forest|Quicksilver Amulet	Hill Giant	-	-

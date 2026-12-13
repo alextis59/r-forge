@@ -1,0 +1,1 @@
+Read [HANDOFF.md](HANDOFF.md) first for the pinned upstream, open work, test commands and integration boundary. The crate lives at the repository root. Keep the local Java reference reproducible and update the handoff and README when coverage changes.

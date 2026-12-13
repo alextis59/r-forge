@@ -1,0 +1,59 @@
+[Cards]
+Assault Griffin
+Auramancer
+Scepter of Empires
+Crown of Empires
+Acidic Slime
+Ajani's Sunstriker
+Llanowar Elves
+Unsummon
+Breaker of Armies
+Benthic Infiltrator
+Kozilek's Channeler
+Throne of Empires
+Nest Invader
+Mogg War Marshal
+Changeling Outcast
+Nameless Inversion
+Warren Soultrader
+Saproling Migration
+Beck // Call
+Fire // Ice
+Archangel Avacyn
+Kongming, "Sleeping Dragon"
+Khabál Ghoul
+Tireless Tracker
+Ragavan, Nimble Pilferer
+Murderous Rider
+Faerie Artisans
+Trostani Discordant
+[Filters]
+Type$Griffin
+Type$Soldier
+Type$Soldier & Modifier$NoToken
+Keyword$Changeling
+Keyword$Devoid
+Keyword$Death|Reach|Trample|Hexproof
+Name$Call|Ice
+Name$Avacyn, the Purifier
+Name$Khabal Ghoul
+Name$Scepter of Empires|Crown of Empires
+Ability$Mana.Colorless
+Ability$Token|Sacrifice
+Type$Creature & Type$Eldrazi
+Color$Colorless
+Color$Colorless & Keyword$Devoid
+Color$WU
+Color$Blue & Color$Green
+Type$Treasure
+Type$Treasure & Modifier$NoToken
+Type$Clue
+Name$Soldier
+Type$Artifact & Type$Treasure
+Type$Adventure
+None$Unused
+[fr-FR]
+Name$Griffon d'assaut
+Name$Couronne d'empires
+Type$créature
+Type$artefact & Modifier$NoToken

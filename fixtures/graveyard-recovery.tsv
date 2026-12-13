@@ -1,0 +1,17 @@
+# case	source	target	owner	response	mana sources
+salvage	Auriok Salvagers	Lion's Eye Diamond	self	-	Plains|Forest
+salvager-dies	Auriok Salvagers	Black Lotus	self	Murder	Plains|Forest
+salvage-stifled	Auriok Salvagers	Sol Ring	self	Stifle	Plains|Forest
+salvage-exiled	Auriok Salvagers	Sol Ring	self	Coffin Purge	Plains|Forest
+ruins	Academy Ruins	Sol Ring	self	-	Island|Forest
+stronghold	Volrath's Stronghold	Grizzly Bears	self	-	Swamp|Forest
+buried	Buried Ruin	Sol Ring	self	-	Forest|Forest
+archaeologist	Argivian Archaeologist	Black Lotus	self	-	Plains|Plains
+reclamation	Phyrexian Reclamation	Grizzly Bears	self	-	Swamp|Forest
+shard-primary	Skeleton Shard	Ornithopter	self	-	Forest|Forest|Forest
+shard-alternate	Skeleton Shard	Ornithopter	self	-	Swamp
+lantern	Reito Lantern	Grizzly Bears	other	-	Forest|Forest|Forest
+bauble	Conjurer's Bauble	Sol Ring	self	-	-
+bauble-decline	Conjurer's Bauble	-	self	-	-
+bauble-exiled	Conjurer's Bauble	Sol Ring	self	Coffin Purge	-
+bauble-countered	Conjurer's Bauble	-	self	Stifle	-

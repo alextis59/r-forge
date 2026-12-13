@@ -1,0 +1,9 @@
+# label	maximum swaps	main	sideboard	one or more opposing main decks
+artifacts	7	4 Lightning Bolt|4 Goblin Guide|4 Monastery Swiftspear|4 Chain Lightning|4 Searing Spear|4 Skullcrack|4 Rift Bolt|24 Mountain	2 Ancient Grudge|3 Pyroblast|2 Anger of the Gods	4 Ensnaring Bridge|2 Smokestack|4 Mother of Runes|4 Wurmcoil Engine|4 Chalice of the Void|4 Sol Ring|4 Mishra's Bauble|22 Plains
+creatures	7	4 Lightning Bolt|4 Goblin Guide|4 Monastery Swiftspear|4 Chain Lightning|4 Searing Spear|4 Skullcrack|4 Rift Bolt|24 Mountain	2 Ancient Grudge|3 Pyroblast|2 Anger of the Gods	4 Llanowar Elves|4 Grizzly Bears|4 Goblin Guide|4 Delver of Secrets|4 Serra Angel|4 Mother of Runes|24 Plains
+graveyard	7	12 Swamp|4 Duress|4 Mind Rot|4 Grizzly Bears|4 Llanowar Elves	4 Tormod's Crypt|3 Nihil Spellbomb|2 Naturalize	4 Griselbrand|4 Reanimate|4 Exhume|4 Entomb|16 Swamp
+combined	2	4 Hill Giant|4 Shock|4 Skullcrack|4 Searing Spear|4 Raging Goblin|16 Mountain	3 Ancient Grudge|3 Anger of the Gods|4 Wrath of God	7 Ornithopter|4 Island;7 Grizzly Bears|4 Forest
+own-combo	7	4 Tome Scour|4 Hedron Crab|4 Glimpse the Unthinkable|4 Counterspell|12 Island	4 Negate|4 Dispel|4 Thoughtseize|4 Island	8 Lightning Bolt|8 Shock|8 Mountain
+empty-side	7	12 Forest|4 Llanowar Elves	-	4 Lightning Bolt|2 Mountain
+no-spells	7	4 Forest|4 Elvish Mystic	2 Naturalize	12 Mountain
+zero-swaps	0	4 Searing Spear|8 Mountain	4 Ancient Grudge	16 Ornithopter

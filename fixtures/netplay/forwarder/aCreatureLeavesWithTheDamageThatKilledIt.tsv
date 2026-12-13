@@ -1,0 +1,37 @@
+Z	1:Battlefield,2:Battlefield,3:Battlefield,4:Hand
+E	forge.game.event.GameEventZone	-	4:-
+E	forge.game.event.GameEventZone	-	4:Stack
+E	forge.game.event.GameEventCardChangeZone	4:Hand:Stack	-
+E	forge.game.event.GameEventCardTapped	-	-
+E	forge.game.event.GameEventManaPool	-	-
+E	forge.game.event.GameEventAddLog	-	-
+E	forge.game.event.GameEventManaPool	-	-
+E	forge.game.event.GameEventCardTapped	-	-
+E	forge.game.event.GameEventManaPool	-	-
+E	forge.game.event.GameEventAddLog	-	-
+E	forge.game.event.GameEventManaPool	-	-
+E	forge.game.event.GameEventSpellAbilityCast	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	0,1,2,3,4,5,6,7,8,9,10,11,12,13	879524741
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventCardDamaged	3	-
+E	forge.game.event.GameEventSpellResolved	-	-
+E	forge.game.event.GameEventZone	-	4:-
+E	forge.game.event.GameEventZone	-	4:Graveyard
+E	forge.game.event.GameEventCardChangeZone	4:Stack:Graveyard	-
+E	forge.game.event.GameEventSpellRemovedFromStack	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventZone	-	-
+E	forge.game.event.GameEventCardDestroyed	-	-
+E	forge.game.event.GameEventZone	-	3:-
+E	forge.game.event.GameEventZone	-	3:Graveyard
+E	forge.game.event.GameEventCardChangeZone	3:Battlefield:Graveyard	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33	1536997369

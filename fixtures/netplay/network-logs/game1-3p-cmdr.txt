@@ -1,0 +1,12 @@
+12:00:00 [INFO ] Harness: Starting 3-player Commander game
+12:00:00 [INFO ] Harness: Applied Commander variant
+12:00:00 [INFO ] Harness: Slot 0 deck=Isamaru, Hound of Konda, ready=true
+12:00:02 [INFO ] Game: Turn 8
+12:00:03 [INFO ] Network: [DeltaSync] Packet #1: Delta=10 bytes, FullState=130 bytes, Savings=92%
+12:00:04 [INFO ] Network: Player recovered after 1.3s outbound buffer saturation (47 server sends)
+12:00:05 [WARN ] Network: [DeltaSync] CHECKSUM MISMATCH! Server=-42, Client=99 at seq=12
+12:00:05 [INFO ] Network: [DeltaSync] Client breakdown: base=10 afterCards=99 final=99
+12:00:05 [INFO ] Network: [DeltaSync] Server breakdown: base=10 afterCards=-42 final=-42
+12:00:06 [WARN] Harness: Remote client needed a replacement snapshot
+12:00:07 [ERROR] Harness: Game timed out
+12:00:08 [INFO ] Harness: RESULT:FAILURE:3:8:2

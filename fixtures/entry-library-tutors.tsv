@@ -1,0 +1,9 @@
+goblin	Boggart Harbinger	Swamp	3	Shock;Raging Goblin
+elemental	Flamekin Harbinger	Mountain	1	Shock;Mulldrifter
+basic	Campus Guide	Forest	2	Shock;Plains
+cave	Compass Gnome	Forest	2	Shock;Promising Vein
+ramp	Treefolk Harbinger	Forest	1	Shock;Oakgnarl Warrior;Forest
+developed	Treefolk Harbinger	Forest	8	Shock;Oakgnarl Warrior;Forest
+no-match	Boggart Harbinger	Swamp	3	Shock;Shock
+source-left	Campus Guide	Forest	2	Shock;Plains
+stifle	Boggart Harbinger	Swamp	3	Shock;Raging Goblin

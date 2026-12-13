@@ -1,0 +1,28 @@
+has|Ainok Bond-Kin
+load|aiNOk Bond-kin|KTK
+has|Ainok Bond-Kin
+get|aiNOk Bond-kin
+set|Ainok Bond-Kin|IMA
+get|Ainok Bond-Kin|IMA
+load|Ainok Bond-Kin|IMA
+set|Ainok Bond-Kin|IMA
+reset
+has|Ainok Bond-Kin
+set|Ainok Bond-Kin|IMA
+set|Ainok Bond-Kin|KTK
+load|Borrowing 100,000 Arrows|unrecognized
+get|Borrowing 100,000 Arrows
+get|Borrowing 100,000 Arrows|CMA
+get|Does Not Exist
+get|does not exist
+load|Dominating Licid|AA
+get|Dominating Licid
+reset
+load|aiNOk Bond-kin|KTK
+all
+set|Ainok Bond-Kin|IMA
+set|Ainok Bond-Kin|KTK
+has|AEther vial
+get|AEther vial|DST
+reset
+has|AEther vial

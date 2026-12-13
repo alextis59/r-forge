@@ -1,0 +1,58 @@
+forge.game.event.GameEventAddLog	L:message L:sourceCard L:type
+forge.game.event.GameEventAnteCardsSelected	L:cards
+forge.game.event.GameEventAttackersDeclared	L:attackersMap L:player
+forge.game.event.GameEventBlockersDeclared	L:blockers L:defendingPlayer
+forge.game.event.GameEventCardAttachment	L:equipment L:newTarget L:oldEntity
+forge.game.event.GameEventCardChangeZone	L:card L:from L:to
+forge.game.event.GameEventCardCounters	I:newValue I:oldValue L:card L:type
+forge.game.event.GameEventCardDamaged	I:amount L:card L:source L:type
+forge.game.event.GameEventCardDestroyed	
+forge.game.event.GameEventCardForetold	L:activatingPlayer
+forge.game.event.GameEventCardModeChosen	Z:log Z:random L:cardName L:mode L:player
+forge.game.event.GameEventCardPhased	Z:phaseState L:card
+forge.game.event.GameEventCardPlotted	L:activatingPlayer L:card
+forge.game.event.GameEventCardRegenerated	L:cards
+forge.game.event.GameEventCardSacrificed	L:card
+forge.game.event.GameEventCardStatsChanged	Z:transform L:cards
+forge.game.event.GameEventCardTapped	Z:tapped L:card
+forge.game.event.GameEventCombatChanged	
+forge.game.event.GameEventCombatEnded	L:attackers L:blockers
+forge.game.event.GameEventCombatUpdate	L:attackers L:blockers
+forge.game.event.GameEventDayTimeChanged	Z:daytime
+forge.game.event.GameEventDoorChanged	Z:unlock L:activatingPlayer L:card L:state
+forge.game.event.GameEventFlipCoin	Z:heads Z:startingToss L:flipper
+forge.game.event.GameEventFlipOntoBattlefield	Z:finished I:timesFlipped L:flipped L:hit L:target
+forge.game.event.GameEventGameFinished	
+forge.game.event.GameEventGameOutcome	I:lastTurnNumber L:matchSummary L:outcomeStrings L:winningPlayerName
+forge.game.event.GameEventGameRestarted	L:whoRestarted
+forge.game.event.GameEventGameStarted	L:firstTurn L:gameType L:players
+forge.game.event.GameEventLandPlayed	L:land L:player
+forge.game.event.GameEventManaBurn	I:amount Z:causedLifeLoss L:player
+forge.game.event.GameEventManaPool	L:colors L:mode L:player
+forge.game.event.GameEventMulligan	L:player
+forge.game.event.GameEventPlayerControl	Z:newControllerIsHuman L:newLobbyPlayerName L:player
+forge.game.event.GameEventPlayerCounters	I:amount I:oldValue L:receiver L:type
+forge.game.event.GameEventPlayerDamaged	I:amount Z:combat Z:infect L:source L:target
+forge.game.event.GameEventPlayerLivesChanged	I:newLives I:oldLives L:player
+forge.game.event.GameEventPlayerPoisoned	I:amount I:oldValue L:receiver L:source
+forge.game.event.GameEventPlayerPriority	L:phase L:priority L:turn
+forge.game.event.GameEventPlayerRadiation	I:change L:receiver L:source
+forge.game.event.GameEventPlayerShardsChanged	I:newShards I:oldShards L:player
+forge.game.event.GameEventPlayerStatsChanged	L:players
+forge.game.event.GameEventRandomLog	L:message
+forge.game.event.GameEventRollDice	I:sides L:results
+forge.game.event.GameEventRollDie	I:result I:sides L:planar
+forge.game.event.GameEventScry	I:toBottom I:toTop L:player
+forge.game.event.GameEventShuffle	L:player
+forge.game.event.GameEventSnapshotRestored	Z:start
+forge.game.event.GameEventSpeedChanged	I:newValue I:oldValue L:player
+forge.game.event.GameEventSpellAbilityCast	I:stackIndex L:sa L:si L:targetDescription
+forge.game.event.GameEventSpellRemovedFromStack	L:sa
+forge.game.event.GameEventSpellResolved	Z:hasFizzled L:spell L:stackDescription
+forge.game.event.GameEventSprocketUpdate	I:oldSprocket I:sprocket L:contraption
+forge.game.event.GameEventSurveil	I:toGraveyard I:toLibrary L:player
+forge.game.event.GameEventTokenCreated	
+forge.game.event.GameEventTurnBegan	I:turnNumber L:turnOwner
+forge.game.event.GameEventTurnEnded	
+forge.game.event.GameEventTurnPhase	L:phase L:phaseDesc L:playerTurn
+forge.game.event.GameEventZone	L:card L:mode L:player L:sa L:zoneType

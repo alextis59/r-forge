@@ -1,0 +1,19 @@
+Z	1:Hand,2:Hand,3:Hand,4:Hand,5:Hand,6:Hand,7:Hand,8:Hand
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	0,1,2,3	225768149
+E	forge.game.event.GameEventPlayerPriority	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventZone	-	1:-
+E	forge.game.event.GameEventZone	-	1:Graveyard
+E	forge.game.event.GameEventCardChangeZone	1:Hand:Graveyard	-
+E	forge.game.event.GameEventAddLog	-	-
+E	forge.game.event.GameEventTurnEnded	-	-
+B	4,5,6,7,8,9	1572713701
+E	forge.game.event.GameEventTurnBegan	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventTurnPhase	-	-
+E	forge.game.event.GameEventPlayerPriority	-	-
+B	10,11,12,13,14	1572713701

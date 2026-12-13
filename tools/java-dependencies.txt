@@ -1,0 +1,7 @@
+225fd56447f2e5e439db3b483a79cd9f294fad9f357f8352b12ee6a3411ebb15 org/testng/testng/7.10.2/testng-7.10.2
+deeac157c8de6822878d85d0c7bc8467a19cc8484d37788f7804f039dde280b1 com/beust/jcommander/1.82/jcommander-1.82
+2296141c1e1f2e1ae35c08d36a9ab4563ecd66e03533fe82630a764e7aa49182 org/mockito/mockito-core/5.14.2/mockito-core-5.14.2
+b7f2b2f111c6ddc09d3d9718ca5895dde16217bb4e5f2d2a6eb571f274909a82 net/bytebuddy/byte-buddy/1.18.14/byte-buddy-1.18.14
+6f9159206c4c7950c7ce571b534dcc6457cc27b960146724fbe70c552dd55b97 net/bytebuddy/byte-buddy-agent/1.18.14/byte-buddy-agent-1.18.14
+95488102feaf2e2858adf6b299353677dac6c15294006f8ed1c5556f8e3cd251 org/objenesis/objenesis/3.4/objenesis-3.4
+4c2f86418ff47ee6b67fbc6adb194e80219b793281b3bda28799d4425bc9a0bd org/assertj/assertj-core/3.26.3/assertj-core-3.26.3

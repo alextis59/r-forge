@@ -1,0 +1,11 @@
+12:00:00 [INFO ] Harness: Starting 2-player Constructed game
+12:00:00 [INFO ] Harness: Slot Alice deck=Goblin Burn, ready=true
+12:00:00 [INFO ] Harness: Slot Bob deck=Boros Lifelink, ready=true
+12:00:01 [INFO ] Game: [GAME EVENT] Turn 1 began
+12:00:02 [INFO ] Network: [DeltaSync] Packet #1: Delta=12 bytes, FullState=150 bytes, Savings=92%, StateOnlyDelta=10 bytes, StateOnlyFull=120 bytes
+12:00:04 [INFO ] Network: [DeltaSync] Sampled checksum for seq=1
+12:00:06 [INFO ] Network: Encoded 95527 bytes (compressed) for GuiGameEvent
+12:00:07 [INFO ] Network: [DeltaSync] Packet #2: Delta=18 bytes, FullState=200 bytes, Savings=91%, StateOnlyDelta=16 bytes, StateOnlyFull=180 bytes
+12:00:08 [INFO ] Game: [GAME EVENT] Turn 12 began
+12:00:09 [INFO ] Game: [GAME EVENT] Game outcome: winner = Alice (Host AI)
+12:00:09 [INFO ] Harness: RESULT:SUCCESS:2:12:0

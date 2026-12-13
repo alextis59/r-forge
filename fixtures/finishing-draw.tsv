@@ -1,0 +1,15 @@
+# case	spell	untapped basics	opposing library	opposing life	own permanents	opposing permanents	X for the prescribed cast
+overdraw	Stroke of Genius	9 Island	3	20	-	-	4
+empty-exactly	Stroke of Genius	8 Island	5	20	-	-	5
+one-short	Stroke of Genius	5 Island	3	20	-	-	2
+zero-x	Stroke of Genius	3 Island	0	20	-	-	0
+maniac	Braingeyser	6 Island	3	20	-	Laboratory Maniac	4
+platinum	Braingeyser	6 Island	2	20	-	Platinum Angel	4
+limited	Inspiration	4 Island	2	20	Spirit of the Labyrinth	-	0
+plain-draw	Inspiration	4 Island	2	20	-	-	0
+shuffle	Blue Sun's Zenith	7 Island	5	20	-	-	4
+half-life	Peer into the Abyss	7 Swamp	9	15	-	-	0
+dreams	Peer into the Abyss	7 Swamp	40	20	Underworld Dreams	-	0
+two-dreams	Peer into the Abyss	7 Swamp	9	11	Underworld Dreams|Underworld Dreams	-	0
+held-dreams	Peer into the Abyss	7 Swamp	8	11	Underworld Dreams|Underworld Dreams	-	0
+last-life	Peer into the Abyss	7 Swamp	0	1	Underworld Dreams	-	0

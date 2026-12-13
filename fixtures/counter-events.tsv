@@ -1,0 +1,28 @@
+# case	first player's battlefield	second player's battlefield	actions
+human	Cloaked Cadet	-	cast Battlegrowth > own/Cloaked Cadet|resolve|resolve
+minus-then-plus	Cloaked Cadet	-	cast Virulent Wound > own/Cloaked Cadet|resolve|cast Battlegrowth > own/Cloaked Cadet|resolve|resolve
+nonhuman	Cloaked Cadet;Grizzly Bears	-	cast Battlegrowth > own/Grizzly Bears|resolve
+opposing-human	Cloaked Cadet	Elite Vanguard	cast Battlegrowth > other/Elite Vanguard|resolve
+twice	Cloaked Cadet;Elite Vanguard	-	cast Battlegrowth > own/Cloaked Cadet|resolve|resolve|cast Battlegrowth > own/Elite Vanguard|resolve
+two-cadets	Cloaked Cadet;Cloaked Cadet	-	cast Battlegrowth > own/Cloaked Cadet|resolve|resolve|resolve
+stifled	Cloaked Cadet	-	cast Battlegrowth > own/Cloaked Cadet|resolve|stifle|resolve|cast Battlegrowth > own/Cloaked Cadet|resolve
+source-leaves	Cloaked Cadet;Elite Vanguard	-	cast Battlegrowth > own/Elite Vanguard|resolve|cast Unsummon > own/Cloaked Cadet|resolve|resolve
+doubling	Cloaked Cadet;Doubling Season	-	cast Battlegrowth > own/Cloaked Cadet|resolve|resolve
+entry	Cloaked Cadet;Uncivil Unrest	-	cast Elite Vanguard|resolve|all
+solemnity	Cloaked Cadet;Solemnity	-	cast Battlegrowth > own/Cloaked Cadet|resolve
+wound-lethal	-	Raging Goblin	cast Virulent Wound > other/Raging Goblin|resolve|resolve
+wound-twice	-	Grizzly Bears	cast Virulent Wound > other/Grizzly Bears|resolve|cast Virulent Wound > other/Grizzly Bears|resolve|resolve|resolve
+wound-stifled	-	Raging Goblin	cast Virulent Wound > other/Raging Goblin|resolve|stifle|resolve
+wound-exile	-	Grizzly Bears	cast Virulent Wound > other/Grizzly Bears|resolve|cast Swords to Plowshares > other/Grizzly Bears|resolve
+wound-bounce	Grizzly Bears	-	cast Virulent Wound > own/Grizzly Bears|resolve|cast Unsummon > own/Grizzly Bears|resolve|cast Grizzly Bears|resolve|cast Murder > own/Grizzly Bears|resolve
+wound-stolen	-	Grizzly Bears	cast Virulent Wound > other/Grizzly Bears|resolve|cast Act of Treason > other/Grizzly Bears|resolve|cast Murder > own/Grizzly Bears|resolve|resolve
+wound-hushed	Hushbringer	Raging Goblin	cast Virulent Wound > other/Raging Goblin|resolve
+wound-teysa	Teysa Karlov	Elite Vanguard	cast Virulent Wound > other/Elite Vanguard|resolve|resolve
+prevented-counter	Solemnity	Elite Vanguard	cast Virulent Wound > other/Elite Vanguard|resolve|cast Disenchant > own/Solemnity|resolve|cast Murder > other/Elite Vanguard|resolve|resolve
+train-alone	Cloaked Cadet;Hill Giant	-	attack Cloaked Cadet
+train-tied	Cloaked Cadet;Grizzly Bears	-	attack Cloaked Cadet+Grizzly Bears
+train-stronger	Cloaked Cadet;Hill Giant	-	attack Cloaked Cadet+Hill Giant|resolve|resolve
+train-partner-gone	Cloaked Cadet;Hill Giant	-	attack Cloaked Cadet+Hill Giant|cast Unsummon > own/Hill Giant|resolve|resolve|resolve
+train-stifled	Cloaked Cadet;Hill Giant	-	attack Cloaked Cadet+Hill Giant|stifle|resolve
+new-turn	Cloaked Cadet	-	cast Battlegrowth > own/Cloaked Cadet|resolve|resolve|next-turn|cast Battlegrowth > own/Cloaked Cadet|resolve|resolve
+wound-expires	-	Grizzly Bears	cast Virulent Wound > other/Grizzly Bears|resolve|next-turn|cast Murder > other/Grizzly Bears|resolve

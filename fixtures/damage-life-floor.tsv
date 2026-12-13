@@ -1,0 +1,8 @@
+# case	defending permanents	defender life	spell	X
+creature	Worship|Grizzly Bears	2	Lightning Helix	0
+no-creature	Worship	2	Lightning Helix	0
+two-copies	Worship|Worship|Grizzly Bears	2	Lightning Helix	0
+unconditional	Ali from Cairo	2	Lightning Helix	0
+unpreventable	Worship|Grizzly Bears	3	Banefire	5
+life-loss	Worship|Grizzly Bears	1	Sign in Blood	0
+above-floor	Worship|Grizzly Bears	9	Lightning Helix	0
